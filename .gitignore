@@ -1,0 +1,7 @@
+# Dependencies & external binaries
+node_modules/
+bin/*.exe
+
+# OS & editor files
+.DS_Store
+Thumbs.db

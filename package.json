@@ -1,0 +1,10 @@
+{
+  "name": "spotify-xpui-clone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Spotify Desktop (xpui + CEF + Cosmos + PathFinder) architectural reconstruction powered by REA evidence",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
